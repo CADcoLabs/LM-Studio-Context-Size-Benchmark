@@ -130,3 +130,5 @@ logs/
 # Configuration backups
 config.yaml.bak
 config_*.yaml.bak
+.agents/
+.claude/
